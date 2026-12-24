@@ -4,13 +4,7 @@ A MySQL database for a restaurant. The [SQL script](./dbmsproject.sql) creates f
 
 ## Data model
 
-```mermaid
-erDiagram
-    Customer |o--o{ CustomerOrder : places
-    CustomerOrder |o--o{ OrderDetail : contains
-    FoodItem |o--o{ OrderDetail : appears_in
-    FoodCategory |o--o{ FoodItem : groups
-```
+![Database schema. Customer links to CustomerOrder and FoodCategory links to FoodItem. OrderDetail references both CustomerOrder and FoodItem.](./docs/schema.svg)
 
 `OrderDetail` connects an order to a menu item and records the quantity. One order can contain multiple items, and the same item can appear in many orders.
 
