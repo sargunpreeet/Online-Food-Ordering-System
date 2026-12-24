@@ -1,0 +1,2 @@
+# This repository's implementation is the MySQL script.
+*.sql linguist-detectable=true linguist-language=SQL

@@ -1,6 +1,5 @@
 -- ======================================================
 -- Online Food Ordering System
--- Author: Your Name
 -- Description: SQL script to manage food orders for a restaurant.
 -- Features:
 --   - Manage food items and categories
